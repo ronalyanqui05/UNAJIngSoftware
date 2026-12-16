@@ -1,4 +1,4 @@
-server:
+﻿server:
   port: 8084
   error:
     include-message: always
@@ -9,6 +9,9 @@ springdoc:
     enabled: true
     path: /doc/swagger-ui.html
 spring:
+  web:
+    error:
+      include-message: always
   jpa:
     hibernate:
       ddl-auto: update
