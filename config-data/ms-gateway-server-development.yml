@@ -45,8 +45,20 @@ spring:
             - id: ms-catalogo-service
               uri: lb://ms-catalogo-service
               predicates:
-                - Path=/categoria/**
-            - id: ms-producto-service
-              uri: lb://ms-producto-service
+                - Path=/categoria/**,/producto/**
+            - id: ms-inventario-service
+              uri: lb://ms-inventario-service
               predicates:
-                - Path=/producto/**
+                - Path=/inventario/**
+            - id: ms-compras-service
+              uri: lb://ms-compras-service
+              predicates:
+                - Path=/compra/**
+            - id: ms-ventas-service
+              uri: lb://ms-ventas-service
+              predicates:
+                - Path=/venta/**
+            - id: ms-caja-service
+              uri: lb://ms-caja-service
+              predicates:
+                - Path=/caja/**
