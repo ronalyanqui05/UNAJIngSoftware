@@ -18,9 +18,9 @@ spring:
     generate-ddl: true
     show-sql: true
   datasource:
-    driver-class-name: org.postgresql.Driver
-    url: jdbc:postgresql://localhost:5432/ms_inventario
-    username: postgres
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:file:C:/Users/asus/h2-data/ms_inventario;AUTO_SERVER=TRUE
+    username: sa
     password: 12345678
   cloud:
     openfeign:
