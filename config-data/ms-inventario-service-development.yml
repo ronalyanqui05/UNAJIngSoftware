@@ -19,7 +19,7 @@ spring:
     show-sql: true
   datasource:
     driver-class-name: org.h2.Driver
-    url: jdbc:h2:file:C:/Users/asus/h2-data/ms_inventario;AUTO_SERVER=TRUE;AUTO_SERVER_PORT=9092
+    url: jdbc:h2:tcp://localhost:9092/ms_inventario
     username: sa
     password: ""
   cloud:
